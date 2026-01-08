@@ -1,0 +1,67 @@
+{
+  "project_info": {
+    "project_number": "620261738481",
+    "project_id": "smart-expense-tracker-a0464",
+    "storage_bucket": "smart-expense-tracker-a0464.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:620261738481:android:cd00b0c3fd361faf676650",
+        "android_client_info": {
+          "package_name": "com.example.expense_tracker"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDbJQ52ah8wsEBEmZj49wQpvldNDg_EFJ4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:620261738481:android:573f112122631c8d676650",
+        "android_client_info": {
+          "package_name": "com.example.mentalhealth"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDbJQ52ah8wsEBEmZj49wQpvldNDg_EFJ4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:620261738481:android:dabc6574e088844a676650",
+        "android_client_info": {
+          "package_name": "com.set"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDbJQ52ah8wsEBEmZj49wQpvldNDg_EFJ4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
